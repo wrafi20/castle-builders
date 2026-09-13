@@ -3,6 +3,7 @@ export const COMPANY = {
   shortName: "Castle Builders",
   tagline: "Custom Remodeling Inc.",
   location: "Warner Robins, GA",
+  website: "https://castlebuildersga.com",
   phone: "478-328-7222",
   phoneHref: "tel:+14783287222",
   email: "castlebd@msn.com",
